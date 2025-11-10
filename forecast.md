@@ -2,9 +2,9 @@
 
 ## Today
 
-Cloudy with a chance of meatballs
+Cloudy with a chance of bacon sarnies
 
 ## Tomorrow
 
-Morning rainbows with light unicorns and flying pigs
+Morning breakfast with light unicorns and flying pigs
 
